@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Guidance - College Placement System</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Header Section (same as dashboard.html) -->
+
+    <main class="career-guidance-main">
+        <h2>Career Guidance</h2>
+        <form id="career-form">
+            <label for="branch">Branch</label>
+            <select id="branch">
+                <option value="cs">Computer Science</option>
+                <option value="it">Information Technology</option>
+                <option value="me">Mechanical Engineering</option>
+                <option value="ce">Civil Engineering</option>
+            </select>
+
+            <label for="interest">Interest</label>
+            <select id="interest">
+                <option value="software">Software</option>
+                <option value="hardware">Hardware</option>
+                <option value="management">Management</option>
+                <option value="research">Research</option>
+            </select>
+
+            <button type="submit">Get Guidance</button>
+        </form>
+        <div id="guidance-output">
+            <!-- Guidance will appear here based on form submission -->
+        </div>
+    </main>
+
+    <script>
+        document.getElementById('career-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const branch = document.getElementById('branch').value;
+            const interest = document.getElementById('interest').value;
+            document.getElementById('guidance-output').innerHTML = `Career Guidance for ${branch} in ${interest} field is provided.`;
+        });
+    </script>
+</body>
+</html>

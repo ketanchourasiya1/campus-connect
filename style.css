@@ -1,0 +1,503 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: #f4f4f4;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Welcome Page */
+.welcome-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #007bff, #00c6ff);
+    color: white;
+    text-align: center;
+    background-image: url('http://www.rpsok.org/banner60_2.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.welcome-section .welcome-text h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+    color: #16c3f8;
+}
+
+.welcome-section .welcome-text span {
+    color: #ffcb05;
+}
+
+.welcome-buttons .btn {
+    display: inline-block;
+    background: rgb(250, 116, 7);
+    color: #007bff;
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2em;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.welcome-buttons .btn:hover {
+    background: #ffcb05;
+    color: #fff;
+}
+
+/* Forms */
+.form-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: white;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    width: 80%;
+    max-width: 400px;
+    margin: auto;
+}
+
+form label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+form input, form select {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    font-size: 1em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.2em;
+    transition: 0.3s ease;
+}
+
+form button:hover {
+    background: #0056b3;
+}
+
+p a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+p a:hover {
+    text-decoration: underline;
+}
+
+.back-link {
+    margin-top: 15px;
+    color: #007bff;
+    text-decoration: none;
+    font-size: 0.9em;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* Header */
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, #149281, #16c3f8); /* Gradient for navigation bar */
+    color: white;
+    padding: 10px 30px;  /* Reduced size */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.p{
+    text-align: center;
+    padding: 40px;
+    background-color: rgba(0, 0, 0, 0.5); /* Dark background to enhance text visibility */
+    border-radius: 10px;
+    max-width: 90%;
+    margin:auto;
+
+}
+
+.dashboard-header .logo h1 {
+    font-size: 1.6rem;
+    margin: 0;
+    font-family: 'Roboto', sans-serif;  /* Designer font style */
+    font-weight: bold;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.dashboard-header .nav-bar a {
+    margin: 0 15px;  /* Reduced margin */
+    color: white;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: 0.3s ease;
+}
+
+.dashboard-header .nav-bar a:hover {
+    color: #ffcb05;
+    border-bottom: 2px solid #ffcb05;
+    padding-bottom: 5px;
+}
+
+.dashboard-header .profile-section {
+    display: flex;
+    align-items: center;
+}
+
+.dashboard-header .profile-icon,
+.dashboard-header .notification-icon {
+    font-size: 1.5em;  /* Adjusted icon size */
+    margin-left: 15px;
+    cursor: pointer;
+    position: relative;
+}
+
+/* Automatic Vibrate Effect on Notification */
+@keyframes vibrate {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    50% { transform: translateX(5px); }
+    75% { transform: translateX(-5px); }
+    100% { transform: translateX(0); }
+}
+
+.dashboard-header .notification-icon {
+    animation: vibrate 1s infinite;
+}
+
+
+/* Main Content */
+.dashboard-main {
+    margin: 10px;
+    padding: 5px;
+
+}
+
+.news-slider {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.news-slider h2 {
+    margin-bottom: 15px;
+}
+
+.slider p {
+    margin: 0;
+    padding: 5px 0;
+}
+
+/* Widgets (Cards) */
+.dashboard-widgets {
+    display: flex;
+    flex-direction: column; /* Stack cards vertically */
+    gap: 10px;
+    margin-top: 10px;
+}
+
+/* Individual Widget Card */
+.widget {
+    background: linear-gradient(135deg, #05a276, #ff7f50); /* Gradient background */
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    transition: 0.3s ease;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+/* Hover Effect */
+.widget:hover .card-details {
+    transform: translateY(0); /* Make details visible on hover */
+}
+
+.widget h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Details (on hover) */
+.card-details {
+    font-size: 1em;
+    line-height: 1.5;
+    margin-top: 15px;
+    opacity: 0;
+    transform: translateY(100%);
+    transition: opacity 0.3s, transform 0.3s ease;
+}
+
+/* News Card */
+.news-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+}
+
+.news-card h3 {
+    font-size: 1.6em;
+    color: #333;
+}
+
+.news-card p {
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+/* Chatbot */
+.chatbot-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-size: 1.2em;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    transition: 0.3s;
+}
+
+.chatbot-button:hover {
+    background: #0056b3;
+}
+
+/* Back to Top Button */
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #007bff;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 50%;
+    font-size: 1.5em;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    transition: 0.3s;
+}
+
+.back-to-top:hover {
+    background: #0056b3;
+}
+
+/* Footer Styles */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+footer a {
+    color: #ffcb05;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.nav-bar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+}
+
+.nav-bar a:hover, .nav-bar .active {
+    text-decoration: underline;
+}
+
+.profile-section {
+    display: flex;
+    align-items: center;
+}
+
+.notification-icon {
+    font-size: 24px;
+    margin-right: 20px;
+}
+
+.profile-icon {
+    font-size: 30px;
+    cursor: pointer;
+}
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: -250px; /* Sidebar hidden off-screen */
+    width: 250px;
+    height: 100%;
+    background-color: #333;
+    color: white;
+    transition: left 0.3s ease;
+    padding-top: 20px;
+}
+
+.sidebar ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    padding: 10px;
+    text-align: center;
+}
+
+.sidebar ul li a {
+    color: white;
+    text-decoration: none;
+    display: block;
+}
+
+.sidebar .profile-details {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.sidebar.open {
+    left: 0;/* Sidebar shown */
+}
+
+/* Profile Icon Styling */
+.profile-icon {
+    cursor: pointer;
+    font-size: 30px;
+}
+
+.career-guidance-main {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#guidance-output {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+}
+
+/* Practice Pages */
+.practice-main, .practice-questions, .placement-drive-main, .job-posting-main, .certification-main {
+    padding: 30px;
+    background-color: aquamarine;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.practice-options button, .placement-drive-main .test-options button {
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+    margin: 10px 0;
+    background-color: #febc16;
+}
+
+/* Questions Section */
+.question {
+    margin-bottom: 20px;
+}
+
+.question input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+/* Job Posting Section */
+.job-list .job-item {
+    padding: 15px;
+    background-color: #fff;
+    margin: 15px 0;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.job-item button {
+    margin-top: 10px;
+    width: 100%;
+}
+
+/* Certification Page */
+.certification-main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.certification-main ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.certification-main ul li {
+    margin: 10px 0;
+}
+
+.certification-main ul li a {
+    color: #007bff;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.certification-main ul li a:hover {
+    text-decoration: underline;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+}
+header {
+    background: linear-gradient(to right, #007bff, #6610f2);
+    color: #fff;
+}
+h1, h2, h4 {
+    font-weight: 600;
+}
+footer {
+    background-color: #222;
+    color: #ddd;
+}

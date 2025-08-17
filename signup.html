@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup - College Placement System</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2>Signup</h2>
+        <form action="dashboard.html" id="signup-form">
+            <!-- User Type Selection -->
+            <label for="signup-type">Are you signing up as Admin or Student?</label>
+            <select id="signup-type" name="signupType" required onchange="toggleIDField()">
+                <option value="" disabled selected>Choose one</option>
+                <option value="student">Student</option>
+                <option value="admin">Admin</option>
+            </select>
+
+            <!-- Common Fields -->
+            <input type="text" placeholder="Full Name" name="fullName" required>
+            <input type="text" placeholder="Username" name="username" required>
+            <input type="email" placeholder="Email ID" name="email" required>
+
+            <!-- Dynamic Field (Enrollment Number or Admin ID) -->
+            <div id="dynamic-id-field">
+                <!-- The field will dynamically change based on the user type -->
+            </div>
+
+            <!-- Password Fields -->
+            <input type="password" placeholder="Password" name="password" required>
+            <input type="password" placeholder="Confirm Password" name="confirmPassword" required>
+
+            <!-- Submit Button -->
+            <button type="submit" class="btn">Signup</button>
+        </form>
+        <p>Already have an account? <a href="login.html">Login</a></p>
+        <a href="index.html" class="back-link">Back to Welcome</a>
+    </div>
+
+    <script>
+        // Function to toggle the dynamic ID field based on user type
+        function toggleIDField() {
+            const userType = document.getElementById('signup-type').value;
+            const dynamicFieldContainer = document.getElementById('dynamic-id-field');
+
+            // Clear existing field
+            dynamicFieldContainer.innerHTML = '';
+
+            // Add the appropriate field
+            if (userType === 'student') {
+                dynamicFieldContainer.innerHTML = `
+                    <input type="text" placeholder="Enrollment Number" name="enrollmentNumber" required>
+                `;
+            } else if (userType === 'admin') {
+                dynamicFieldContainer.innerHTML = `
+                    <input type="text" placeholder="Admin ID" name="adminID" required>
+                `;
+            }
+        }
+    </script>
+</body>
+</html>
